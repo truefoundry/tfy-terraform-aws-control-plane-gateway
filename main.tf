@@ -263,7 +263,7 @@ module "truefoundry" {
         }
       }
       "discovery" = {
-        "hub" = "gcr.io/istio-release"
+        "hub" = "tfy.jfrog.io/tfy-images/istio-release"
       }
       "tfyGateway" = {
         "httpsRedirect" = true
